@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FAF8F5;
+    color: #1A1816;
+  }
+}
+
+.paper-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E6DFD5;
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(26, 24, 22, 0.04);
+}
+
+.warm-pill {
+  border: 1px solid #E6DFD5;
+  background-color: #F3EFE9;
+  color: #3D3833;
+}

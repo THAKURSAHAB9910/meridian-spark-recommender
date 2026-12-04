@@ -1,0 +1,344 @@
+{
+  "generated_at": "2026-12-02 00:52:16",
+  "total_pipeline_sec": 469.41,
+  "dataset": {
+    "customers_generated": 450,
+    "products_generated": 42,
+    "raw_transactions_generated": 6624,
+    "output_dir": "data\\raw"
+  },
+  "etl_audit": {
+    "raw_transactions": 6624,
+    "clean_transactions": 6065,
+    "dropped_total": 559,
+    "dropped_missing_ids": 211,
+    "dropped_duplicates": 138,
+    "dropped_invalid_qty": 105,
+    "dropped_price_outliers": 105,
+    "retention_rate_pct": 91.56,
+    "unique_customers": 450,
+    "unique_products": 42,
+    "interaction_edges": 4062,
+    "category_summary": [
+      {
+        "category": "Workspace & Desk",
+        "revenue": 92672.6,
+        "units": 1241,
+        "buyers": 273,
+        "orders": 741
+      },
+      {
+        "category": "Audio & Focus",
+        "revenue": 88911.75,
+        "units": 951,
+        "buyers": 258,
+        "orders": 617
+      },
+      {
+        "category": "Travel & Carry",
+        "revenue": 70559.15,
+        "units": 738,
+        "buyers": 174,
+        "orders": 447
+      },
+      {
+        "category": "Coffee & Kitchen",
+        "revenue": 54694.95,
+        "units": 1096,
+        "buyers": 254,
+        "orders": 631
+      },
+      {
+        "category": "Trail & Wellness",
+        "revenue": 48173.1,
+        "units": 692,
+        "buyers": 74,
+        "orders": 309
+      },
+      {
+        "category": "Home & Living",
+        "revenue": 42705.8,
+        "units": 987,
+        "buyers": 208,
+        "orders": 550
+      }
+    ],
+    "monthly_summary": [
+      {
+        "event_month": "2026-05",
+        "revenue": 55041.95,
+        "orders": 321,
+        "active_customers": 233
+      },
+      {
+        "event_month": "2026-06",
+        "revenue": 62951.05,
+        "orders": 357,
+        "active_customers": 258
+      },
+      {
+        "event_month": "2026-07",
+        "revenue": 62096.45,
+        "orders": 339,
+        "active_customers": 232
+      },
+      {
+        "event_month": "2026-08",
+        "revenue": 69766.9,
+        "orders": 366,
+        "active_customers": 253
+      },
+      {
+        "event_month": "2026-09",
+        "revenue": 62820.2,
+        "orders": 368,
+        "active_customers": 254
+      },
+      {
+        "event_month": "2026-10",
+        "revenue": 62234.4,
+        "orders": 351,
+        "active_customers": 243
+      },
+      {
+        "event_month": "2026-11",
+        "revenue": 22806.4,
+        "orders": 123,
+        "active_customers": 108
+      }
+    ],
+    "etl_runtime_sec": 16.77
+  },
+  "graph_summary": {
+    "bipartite_vertices": 492,
+    "bipartite_edges": 4062,
+    "copurchase_edges": 664,
+    "connected_components": 1,
+    "avg_bipartite_degree": 16.51,
+    "triangle_motifs_found": 6156,
+    "cross_category_bridges": 535,
+    "graph_runtime_sec": 5.902
+  },
+  "mllib": {
+    "best_als_config": {
+      "rank": 12,
+      "reg_param": 0.12,
+      "val_rmse": 6.1367,
+      "val_mae": 5.273
+    },
+    "als_tuning_log": [
+      {
+        "rank": 12,
+        "reg_param": 0.06,
+        "val_rmse": 6.1413,
+        "val_mae": 5.2792,
+        "fit_time_sec": 19.045
+      },
+      {
+        "rank": 12,
+        "reg_param": 0.12,
+        "val_rmse": 6.1367,
+        "val_mae": 5.273,
+        "fit_time_sec": 16.356
+      },
+      {
+        "rank": 20,
+        "reg_param": 0.06,
+        "val_rmse": 6.276,
+        "val_mae": 5.3931,
+        "fit_time_sec": 16.494
+      },
+      {
+        "rank": 20,
+        "reg_param": 0.12,
+        "val_rmse": 6.259,
+        "val_mae": 5.3751,
+        "fit_time_sec": 15.923
+      },
+      {
+        "rank": 28,
+        "reg_param": 0.06,
+        "val_rmse": 6.3054,
+        "val_mae": 5.4291,
+        "fit_time_sec": 17.436
+      },
+      {
+        "rank": 28,
+        "reg_param": 0.12,
+        "val_rmse": 6.2943,
+        "val_mae": 5.4129,
+        "fit_time_sec": 16.919
+      }
+    ],
+    "gbt_metrics": {
+      "model": "GBTClassifier",
+      "auc_roc": 0.9384,
+      "auc_pr": 0.9863,
+      "accuracy": 0.8687,
+      "f1": 0.8709
+    },
+    "rf_metrics": {
+      "model": "RandomForestClassifier",
+      "auc_roc": 0.9361,
+      "auc_pr": 0.9857,
+      "accuracy": 0.8577,
+      "f1": 0.8522
+    },
+    "feature_importances": [
+      {
+        "feature": "pair_views",
+        "importance": 0.2395
+      },
+      {
+        "feature": "pair_carts",
+        "importance": 0.1894
+      },
+      {
+        "feature": "cust_degree",
+        "importance": 0.0948
+      },
+      {
+        "feature": "distinct_products",
+        "importance": 0.0717
+      },
+      {
+        "feature": "avg_order_value",
+        "importance": 0.0573
+      },
+      {
+        "feature": "cust_pagerank",
+        "importance": 0.0542
+      },
+      {
+        "feature": "recency_days",
+        "importance": 0.0475
+      },
+      {
+        "feature": "prod_copurchase_degree",
+        "importance": 0.0471
+      },
+      {
+        "feature": "price",
+        "importance": 0.046
+      },
+      {
+        "feature": "units_sold",
+        "importance": 0.0383
+      }
+    ],
+    "mllib_runtime_sec": 165.709
+  },
+  "evaluation": {
+    "strategy_comparison": [
+      {
+        "strategy": "Popularity Baseline",
+        "precision_at_5": 0.1063,
+        "precision_at_10": 0.0945,
+        "recall_at_5": 0.2459,
+        "recall_at_10": 0.4404,
+        "ndcg_at_5": 0.1939,
+        "ndcg_at_10": 0.2701,
+        "map_at_10": 0.1808,
+        "catalog_coverage_pct": 52.38
+      },
+      {
+        "strategy": "Spark MLlib ALS",
+        "precision_at_5": 0.2226,
+        "precision_at_10": 0.1589,
+        "recall_at_5": 0.5592,
+        "recall_at_10": 0.7858,
+        "ndcg_at_5": 0.448,
+        "ndcg_at_10": 0.5366,
+        "map_at_10": 0.4069,
+        "catalog_coverage_pct": 100.0
+      },
+      {
+        "strategy": "Hybrid ALS + GraphX",
+        "precision_at_5": 0.2505,
+        "precision_at_10": 0.1729,
+        "recall_at_5": 0.627,
+        "recall_at_10": 0.8384,
+        "ndcg_at_5": 0.5256,
+        "ndcg_at_10": 0.6104,
+        "map_at_10": 0.4856,
+        "catalog_coverage_pct": 100.0
+      }
+    ],
+    "rank_sensitivity": [
+      {
+        "rank": 8,
+        "rmse": 6.0791,
+        "precision_at_10": 0.1474,
+        "ndcg_at_10": 0.5394,
+        "fit_time_sec": 18.276
+      },
+      {
+        "rank": 16,
+        "rmse": 6.1963,
+        "precision_at_10": 0.1342,
+        "ndcg_at_10": 0.4813,
+        "fit_time_sec": 18.364
+      },
+      {
+        "rank": 24,
+        "rmse": 6.3055,
+        "precision_at_10": 0.1147,
+        "ndcg_at_10": 0.4117,
+        "fit_time_sec": 18.085
+      },
+      {
+        "rank": 32,
+        "rmse": 6.336,
+        "precision_at_10": 0.1234,
+        "ndcg_at_10": 0.4552,
+        "fit_time_sec": 19.523
+      }
+    ]
+  },
+  "scalability": {
+    "core_scaling": [
+      {
+        "workers": "local[1]",
+        "cores": 1,
+        "records_processed": 12186,
+        "runtime_sec": 64.354,
+        "speedup": 1.0
+      },
+      {
+        "workers": "local[2]",
+        "cores": 2,
+        "records_processed": 12186,
+        "runtime_sec": 19.622,
+        "speedup": 3.28
+      },
+      {
+        "workers": "local[4]",
+        "cores": 4,
+        "records_processed": 12186,
+        "runtime_sec": 19.744,
+        "speedup": 3.26
+      }
+    ],
+    "volume_scaling": [
+      {
+        "scale_label": "1x",
+        "records": 4062,
+        "runtime_sec": 18.508,
+        "throughput_rec_per_sec": 219.5
+      },
+      {
+        "scale_label": "2x",
+        "records": 8124,
+        "runtime_sec": 19.087,
+        "throughput_rec_per_sec": 425.6
+      },
+      {
+        "scale_label": "4x",
+        "records": 16248,
+        "runtime_sec": 18.512,
+        "throughput_rec_per_sec": 877.7
+      }
+    ],
+    "base_interaction_count": 4062
+  }
+}

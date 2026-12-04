@@ -1,0 +1,43 @@
+product_num_id,product_id,title,category,price,avg_rating,tags,units_sold,total_revenue,unique_buyers,views,carts,purchases,purchase_share
+1,P101,Precision Pour-Over Kettle,Coffee & Kitchen,88.0,4.8,"kettle,pour-over,morning",128,10837.2,75,10,17,101,0.7891
+2,P102,Conical Burr Hand Grinder,Coffee & Kitchen,115.0,4.9,"grinder,espresso,coffee",121,13288.25,79,16,18,97,0.7405
+3,P103,Ceramic V60 Dripper,Coffee & Kitchen,28.0,4.7,"dripper,filter,coffee",105,2784.6,73,10,16,90,0.7759
+4,P104,Double-Wall Espresso Glasses,Coffee & Kitchen,34.0,4.6,"glassware,espresso,kitchen",162,5222.4,95,27,32,135,0.6959
+5,P105,Digital Brew Scale (0.1g),Coffee & Kitchen,46.0,4.8,"scale,timer,coffee",123,5363.6,81,16,25,91,0.6894
+6,P106,Single-Origin Ethiopian Beans,Coffee & Kitchen,22.0,4.9,"beans,roast,coffee",187,3910.5,96,24,21,148,0.7668
+7,P107,Artisan Matcha Whisk Set,Coffee & Kitchen,42.0,4.7,"matcha,tea,ceramic",145,5720.4,84,18,17,111,0.7603
+8,P108,Seasoned Cast Iron Skillet,Coffee & Kitchen,64.0,4.8,"cookware,kitchen,skillet",125,7568.0,80,16,18,110,0.7639
+9,P201,Solid Walnut Monitor Riser,Workspace & Desk,129.0,4.8,"desk,walnut,ergonomic",130,16015.35,84,19,22,103,0.7153
+10,P202,Tactile Mechanical Keyboard,Workspace & Desk,148.0,4.9,"keyboard,typing,desk",166,23191.6,113,26,29,138,0.715
+11,P203,Warm LED Architect Lamp,Workspace & Desk,76.0,4.7,"lighting,desk,lamp",197,14155.0,111,26,25,147,0.7424
+12,P204,Merino Felt Desk Mat,Workspace & Desk,39.0,4.6,"felt,desk,mat",116,4329.0,74,26,20,95,0.6738
+13,P205,Ergonomic Vertical Mouse,Workspace & Desk,68.0,4.5,"mouse,ergonomic,workspace",128,8194.0,81,13,21,107,0.7589
+14,P206,Machined Brass Fountain Pen,Workspace & Desk,54.0,4.8,"pen,writing,brass",148,7497.9,88,14,16,112,0.7887
+15,P207,Lay-Flat Dotted Notebook,Workspace & Desk,21.0,4.7,"notebook,journal,paper",136,2719.5,80,16,19,102,0.7445
+16,P208,100W GaN USB-C Dock,Workspace & Desk,79.0,4.7,"usb-c,charger,desk",220,16570.25,122,24,20,169,0.7934
+17,P301,Insulated Trail Flask 32oz,Trail & Wellness,38.0,4.8,"hydration,flask,trail",125,4554.3,60,18,17,106,0.7518
+18,P302,Merino Crew Trail Socks,Trail & Wellness,24.0,4.9,"socks,merino,hiking",121,2726.4,49,12,26,92,0.7077
+19,P303,Cork Alignment Yoga Mat,Trail & Wellness,84.0,4.7,"yoga,cork,wellness",80,6430.2,43,12,9,60,0.7407
+20,P304,Packable Ripstop Windbreaker,Trail & Wellness,118.0,4.6,"jacket,outdoor,trail",87,9811.7,48,8,14,69,0.7582
+21,P305,Polarized Trail Sunglasses,Trail & Wellness,95.0,4.7,"eyewear,sun,outdoor",65,5871.0,39,8,13,52,0.7123
+22,P306,Deep-Tissue Foam Roller,Trail & Wellness,36.0,4.6,"recovery,fitness,wellness",74,2516.4,38,5,9,61,0.8133
+23,P307,Lightweight Hydration Vest,Trail & Wellness,112.0,4.8,"running,trail,vest",74,7868.0,41,6,7,58,0.8169
+24,P308,Canvas Weekender Duffel,Trail & Wellness,134.0,4.7,"duffel,weekend,bag",66,8395.1,40,10,13,52,0.6933
+25,P401,Studio Reference Headphones,Audio & Focus,225.0,4.9,"headphones,audio,focus",189,40488.75,120,28,28,154,0.7333
+26,P402,Walnut Bluetooth Speaker,Audio & Focus,159.0,4.8,"speaker,walnut,audio",153,23341.2,90,21,15,118,0.7662
+27,P403,Acoustic Focus Earplugs,Audio & Focus,29.0,4.6,"earplugs,sleep,focus",166,4534.15,98,20,33,140,0.7254
+28,P404,Braided Studio Patch Cable,Audio & Focus,19.0,4.5,"cable,audio,accessories",121,2149.85,80,14,28,98,0.7
+29,P405,Portable Hi-Fi DAC Dongle,Audio & Focus,62.0,4.7,"dac,hi-fi,audio",185,10881.0,109,25,32,147,0.7206
+30,P406,Acoustic Desk Felt Panels,Audio & Focus,58.0,4.5,"acoustic,studio,focus",137,7516.8,83,12,18,109,0.7842
+31,P501,Belgian Linen Throw Blanket,Home & Living,92.0,4.8,"linen,throw,living",107,9365.6,68,17,17,81,0.7043
+32,P502,Cedar & Vetiver Soy Candle,Home & Living,28.0,4.8,"candle,scent,home",323,8621.2,148,43,37,246,0.7546
+33,P503,Stoneware Bedside Carafe,Home & Living,44.0,4.7,"carafe,ceramic,home",214,8905.6,109,20,24,159,0.7833
+34,P504,Woven Seagrass Basket,Home & Living,48.0,4.6,"storage,woven,home",109,4932.0,68,17,16,90,0.7317
+35,P505,Amber Glass Dispenser Set,Home & Living,32.0,4.7,"bath,glass,home",118,3601.6,67,17,19,92,0.7188
+36,P506,Minimalist Matte Wall Clock,Home & Living,66.0,4.6,"clock,decor,living",116,7279.8,72,13,18,94,0.752
+37,P601,Waxed Canvas Tech Pouch,Travel & Carry,45.0,4.8,"pouch,organizer,carry",184,7926.75,87,21,24,148,0.7668
+38,P602,24L Everyday Commuter Pack,Travel & Carry,168.0,4.9,"backpack,commute,travel",133,21084.0,73,16,18,111,0.7655
+39,P603,Full-Grain Leather Cardholder,Travel & Carry,52.0,4.7,"wallet,leather,carry",107,5254.6,66,11,15,85,0.7658
+40,P604,Leather Passport Sleeve,Travel & Carry,59.0,4.8,"passport,travel,leather",97,5369.0,58,7,16,78,0.7723
+41,P605,Compression Packing Cubes,Travel & Carry,41.0,4.7,"packing,luggage,travel",101,3938.05,63,14,20,82,0.7069
+42,P606,Recycled Carry-On Spinner,Travel & Carry,245.0,4.8,"luggage,carry-on,travel",116,26986.75,70,10,11,88,0.8073

@@ -1,0 +1,43 @@
+product_num_id,product_id,title,category,price,pagerank,bipartite_degree,copurchase_degree,triangle_count,component_id
+32,P502,Cedar & Vetiver Soy Candle,Home & Living,28.0,10.26242,173,27,350,1
+25,P401,Studio Reference Headphones,Audio & Focus,225.0,9.02005,147,33,491,1
+16,P208,100W GaN USB-C Dock,Workspace & Desk,79.0,8.59004,144,33,491,1
+10,P202,Tactile Mechanical Keyboard,Workspace & Desk,148.0,7.75677,142,33,491,1
+11,P203,Warm LED Architect Lamp,Workspace & Desk,76.0,7.46132,141,33,491,1
+33,P503,Stoneware Bedside Carafe,Home & Living,44.0,7.43111,129,27,350,1
+29,P405,Portable Hi-Fi DAC Dongle,Audio & Focus,62.0,7.21753,140,33,491,1
+26,P402,Walnut Bluetooth Speaker,Audio & Focus,159.0,6.77703,108,33,491,1
+37,P601,Waxed Canvas Tech Pouch,Travel & Carry,45.0,6.33593,98,35,482,1
+4,P104,Double-Wall Espresso Glasses,Coffee & Kitchen,34.0,6.01364,124,41,623,1
+9,P201,Solid Walnut Monitor Riser,Workspace & Desk,129.0,5.86917,107,33,491,1
+27,P403,Acoustic Focus Earplugs,Audio & Focus,29.0,5.86756,128,33,491,1
+6,P106,Single-Origin Ethiopian Beans,Coffee & Kitchen,22.0,5.85172,114,41,623,1
+38,P602,24L Everyday Commuter Pack,Travel & Carry,168.0,5.77308,95,35,482,1
+2,P102,Conical Burr Hand Grinder,Coffee & Kitchen,115.0,5.64114,97,41,623,1
+14,P206,Machined Brass Fountain Pen,Workspace & Desk,54.0,5.52231,105,33,491,1
+30,P406,Acoustic Desk Felt Panels,Audio & Focus,58.0,5.42645,101,32,460,1
+42,P606,Recycled Carry-On Spinner,Travel & Carry,245.0,5.39409,80,35,482,1
+8,P108,Seasoned Cast Iron Skillet,Coffee & Kitchen,64.0,5.30732,100,41,623,1
+7,P107,Artisan Matcha Whisk Set,Coffee & Kitchen,42.0,5.29066,98,41,623,1
+13,P205,Ergonomic Vertical Mouse,Workspace & Desk,68.0,5.26007,98,33,491,1
+1,P101,Precision Pour-Over Kettle,Coffee & Kitchen,88.0,5.11926,87,41,623,1
+36,P506,Minimalist Matte Wall Clock,Home & Living,66.0,4.89982,92,27,350,1
+5,P105,Digital Brew Scale (0.1g),Coffee & Kitchen,46.0,4.83373,103,41,623,1
+31,P501,Belgian Linen Throw Blanket,Home & Living,92.0,4.71814,85,27,350,1
+15,P207,Lay-Flat Dotted Notebook,Workspace & Desk,21.0,4.47672,97,33,491,1
+28,P404,Braided Studio Patch Cable,Audio & Focus,19.0,4.41861,108,33,491,1
+12,P204,Merino Felt Desk Mat,Workspace & Desk,39.0,4.4123,103,33,491,1
+35,P505,Amber Glass Dispenser Set,Home & Living,32.0,4.32752,86,27,350,1
+17,P301,Insulated Trail Flask 32oz,Trail & Wellness,38.0,4.31847,66,21,210,1
+34,P504,Woven Seagrass Basket,Home & Living,48.0,4.30409,88,27,350,1
+39,P603,Full-Grain Leather Cardholder,Travel & Carry,52.0,4.27457,77,35,482,1
+3,P103,Ceramic V60 Dripper,Coffee & Kitchen,28.0,4.0511,85,40,592,1
+41,P605,Compression Packing Cubes,Travel & Carry,41.0,3.90401,82,35,482,1
+40,P604,Leather Passport Sleeve,Travel & Carry,59.0,3.74962,72,35,482,1
+20,P304,Packable Ripstop Windbreaker,Trail & Wellness,118.0,3.70971,53,21,210,1
+18,P302,Merino Crew Trail Socks,Trail & Wellness,24.0,3.63343,64,21,210,1
+19,P303,Cork Alignment Yoga Mat,Trail & Wellness,84.0,3.23051,53,21,210,1
+23,P307,Lightweight Hydration Vest,Trail & Wellness,112.0,3.12224,49,21,210,1
+24,P308,Canvas Weekender Duffel,Trail & Wellness,134.0,3.08468,50,21,210,1
+21,P305,Polarized Trail Sunglasses,Trail & Wellness,95.0,2.81404,49,21,210,1
+22,P306,Deep-Tissue Foam Roller,Trail & Wellness,36.0,2.72166,44,21,210,1

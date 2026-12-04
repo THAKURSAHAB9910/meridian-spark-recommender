@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# Spark / Scala
+spark/graphx/target/
+spark/graphx/project/target/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Next.js / Node
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
